@@ -1,0 +1,15 @@
+[
+    { "entity": "role", "type_form": "modal" },
+    { "entity": "menu", "type_form": "modal" },
+    { "entity": "role-access", "type_form": "page" },
+    { "entity": "academic-year", "type_form": "modal" },
+    { "entity": "announcement", "type_form": "modal" },
+    { "entity": "assignment", "type_form": "modal" },
+    { "entity": "assignment-submission", "type_form": "modal" },
+    { "entity": "class", "type_form": "modal" },
+    { "entity": "schedule", "type_form": "page" },
+    { "entity": "student", "type_form": "page" },
+    { "entity": "subject", "type_form": "modal" },
+    { "entity": "teacher", "type_form": "page" },
+    { "entity": "user", "type_form": "page" }
+]
